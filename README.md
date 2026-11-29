@@ -26,7 +26,7 @@ https://archive.ics.uci.edu/dataset/502/online+retail+ii
 ## Team
 | Member | Role | Notebook sections |
 |---|---|---|
-| Dương (Team leader) | Business & Data Analyst | 1-4: Business context, data collection, EDA |
+| Dương | Business & Data Analyst | 1-4: Business context, data collection, EDA |
 | Như | Data Engineer | 5-6: Data cleaning, feature engineering |
 | Ngọc | ML Modeler | 7-8: Models and evaluation |
 | Bảo | Business Insight & Tools | 9-11: Cluster profiling, tool comparison, limitations |
