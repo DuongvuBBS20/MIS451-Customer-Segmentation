@@ -24,7 +24,7 @@ https://archive.ics.uci.edu/dataset/502/online+retail+ii
 1,067,371 transactions from 01/12/2009 to 09/12/2011, 8 columns. After cleaning and aggregation: 5,852 customers with 7 features.
 
 ## Team
-| Member | Role | Notebook sections |
+| Member | Notebook sections |
 |---|---|---|
 | Dương | 1-4: Business context, data collection, EDA |
 | Như | 5-6: Data cleaning, feature engineering |
