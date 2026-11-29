@@ -1,6 +1,6 @@
 # Customer Segmentation for an Online Retailer using Clustering
 
-**MIS 451 – Machine Learning for Business** · Group Project: *Clustering - Business Pattern Discovery and Segmentation*
+**MIS 451 - Machine Learning for Business** · Group Project: *Clustering - Business Pattern Discovery and Segmentation*
 
 We group customers of a UK online retailer by their purchasing behaviour using three clustering models (K-Means, Hierarchical, Autoencoder + K-Means), then turn each segment into business recommendations.
 
