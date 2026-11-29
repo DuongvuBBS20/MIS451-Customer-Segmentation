@@ -25,7 +25,7 @@ https://archive.ics.uci.edu/dataset/502/online+retail+ii
 
 ## Team
 | Member | Notebook sections |
-|---|---|---|
+|---|---|
 | Dương | 1-4: Business context, data collection, EDA |
 | Như | 5-6: Data cleaning, feature engineering |
 | Ngọc | 7-8: Models and evaluation |
