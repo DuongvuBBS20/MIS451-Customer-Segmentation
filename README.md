@@ -14,7 +14,7 @@ The notebook reads the data directly from this repo. Click the badge, then **Run
 ├── data/
 │   └── online_retail_II.csv.gz            # dataset (both Excel sheets combined, compressed)
 └── notebooks/
-    └── MIS451_Customer_Segmentation.ipynb # full project notebook
+    └── MIS451_GroupD2NB_Clustering.ipynb # full project notebook
 ```
 
 ## Dataset
