@@ -5,7 +5,7 @@
 We group customers of a UK online retailer by their purchasing behaviour using three clustering models (K-Means, Hierarchical, Autoencoder + K-Means), then turn each segment into business recommendations.
 
 ## Open in Google Colab
-[![Open In Colab]https://colab.research.google.com/github/DuongvuBBS20/MIS451_GroupD2NB_Clustering/blob/main/notebooks/MIS451_GroupD2NB_Clustering%20.ipynb
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DuongvuBBS20/MIS451_GroupD2NB_Clustering/blob/main/notebooks/MIS451_GroupD2NB_Clustering%20.ipynb)
 
 The notebook reads the data directly from this repo. Click the badge, then **Runtime → Run all**.
 
